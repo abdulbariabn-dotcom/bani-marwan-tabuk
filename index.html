@@ -1,0 +1,462 @@
+            
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>بني مروان في منطقة تبوك</title>
+    
+    <!-- ميتا تاقز خاصة بتطبيقات الويب التقدمية (PWA) -->
+    <meta name="description" content="توثيق أهلي للامتداد الزمني والحضور الاجتماعي لأسر وفروع قبيلة بني مروان (708) في منطقة تبوك.">
+    <meta name="theme-color" content="#6e0e0e">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="بني مروان تبوك">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <!-- أيقونات التطبيق -->
+    <link id="app-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Crect width='240' height='240' rx='48' fill='%236e0e0e'/%3E%3Ccircle cx='120' cy='120' r='106' fill='%236e0e0e' stroke='%23f3b260' stroke-width='6'/%3E%3C/svg%3E">
+    <link id="apple-icon" rel="apple-touch-icon" href="">
+    <link id="pwa-manifest" rel="manifest" href="">
+
+    <!-- خط Tajawal من Google Fonts مع خط النظام كبديل سريع -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Tajawal', 'system-ui', '-apple-system', 'Segoe UI', 'Tahoma', 'Arial', 'sans-serif'],
+                    },
+                    colors: {
+                        heritage: {
+                            burgundy: '#6e0e0e',
+                            dark: '#4a0808',
+                            gold: '#f3b260',
+                            cream: '#fcf8f2',
+                            creamDark: '#f3ebe0',
+                            ink: '#2c1810',
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        body {
+            background-color: #fcf8f2;
+            color: #2c1810;
+            font-family: 'Tajawal', system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .heritage-hero-bg {
+            background-color: #6e0e0e;
+            background-image:
+                radial-gradient(rgba(243, 178, 96, 0.14) 1.5px, transparent 1.5px),
+                linear-gradient(160deg, #4a0808 0%, #6e0e0e 55%, #4a0808 100%);
+            background-size: 26px 26px, 100% 100%;
+        }
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: translateY(12px) scale(0.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .modal-card {
+            animation: modalFadeIn 0.2s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col bg-heritage-cream text-heritage-ink pb-20 md:pb-0">
+
+    <!-- 1. الشريط العلوي الثابت -->
+    <header class="sticky top-0 z-40 bg-heritage-dark/95 backdrop-blur-md border-b border-heritage-gold/40 shadow-md">
+        <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+            <a href="#home" class="flex items-center gap-2.5 min-w-0">
+                <!-- الشعار المصغر -->
+                <svg class="w-10 h-10 shrink-0" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="120" cy="120" r="108" fill="#6e0e0e" stroke="#f3b260" stroke-width="6"/>
+                    <line x1="120" y1="14" x2="120" y2="44" stroke="#f3b260" stroke-width="5" stroke-linecap="round"/>
+                    <line x1="120" y1="86" x2="120" y2="154" stroke="#f3b260" stroke-width="5" stroke-linecap="round"/>
+                    <line x1="120" y1="196" x2="120" y2="226" stroke="#f3b260" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M72 64 Q124 114 173 190 Q116 119 68 68 Z" fill="#f3b260"/>
+                    <path d="M62 76 L80 56" stroke="#f3b260" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M70 65 L56 50 Q50 44 55 38" stroke="#f3b260" stroke-width="6" stroke-linecap="round" fill="none"/>
+                    <path d="M168 64 Q116 114 67 190 Q124 119 172 68 Z" fill="#f3b260"/>
+                    <path d="M178 76 L160 56" stroke="#f3b260" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M170 65 L184 50 Q190 44 185 38" stroke="#f3b260" stroke-width="6" stroke-linecap="round" fill="none"/>
+                    <text x="176" y="128" fill="#f3b260" font-family="Tajawal, sans-serif" font-size="28" font-weight="800" text-anchor="middle">بني</text>
+                    <text x="64" y="128" fill="#f3b260" font-family="Tajawal, sans-serif" font-size="26" font-weight="800" text-anchor="middle">مروان</text>
+                    <text x="120" y="75" fill="#f3b260" font-family="Tajawal, sans-serif" font-size="26" font-weight="800" text-anchor="middle">708</text>
+                    <text x="120" y="186" fill="#f3b260" font-family="Tajawal, sans-serif" font-size="26" font-weight="800" text-anchor="middle">708</text>
+                </svg>
+                <span class="text-white font-extrabold text-sm sm:text-lg truncate">بني مروان في تبوك</span>
+            </a>
+
+            <button id="install-btn" type="button" class="inline-flex items-center gap-1.5 bg-heritage-gold hover:bg-amber-300 text-heritage-dark font-bold text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-xl shadow transition-all active:scale-95 shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/>
+                </svg>
+                <span>إضافة للشاشة الرئيسية</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-1">
+        <!-- 2. القسم الرئيسي (Hero Section) -->
+        <section id="home" class="heritage-hero-bg text-white border-b-4 border-heritage-gold">
+            <div class="max-w-4xl mx-auto px-5 py-12 sm:py-16 text-center">
+                
+                <!-- الشعار الرئيسي SVG -->
+                <div class="mx-auto w-48 h-48 sm:w-56 sm:h-56 rounded-full shadow-2xl mb-4 bg-heritage-burgundy">
+                    <svg id="hero-emblem" class="w-full h-full" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شعار بني مروان 708">
+                        <!-- الخلفية الدائرية العنابية والإطار الذهبي -->
+                        <circle cx="120" cy="120" r="108" fill="#6e0e0e" stroke="#f3b260" stroke-width="6"/>
+
+                        <!-- الخط العمودي المتقطع (يظهر مع وجود الرقم 708) -->
+                        <g id="emblem-line-split">
+                            <line x1="120" y1="14" x2="120" y2="44" stroke="#f3b260" stroke-width="4.5" stroke-linecap="round"/>
+                            <line x1="120" y1="86" x2="120" y2="154" stroke="#f3b260" stroke-width="4.5" stroke-linecap="round"/>
+                            <line x1="120" y1="196" x2="120" y2="226" stroke="#f3b260" stroke-width="4.5" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- الخط العمودي المتصل (يظهر عند إخفاء الرقم 708) -->
+                        <line id="emblem-line-full" x1="120" y1="14" x2="120" y2="226" stroke="#f3b260" stroke-width="4.5" stroke-linecap="round" style="display: none;"/>
+
+                        <!-- السيف العربي الأول -->
+                        <g>
+                            <path d="M72 64 Q124 114 173 190 Q116 119 68 68 Z" fill="#f3b260"/>
+                            <path d="M62 76 L80 56" stroke="#f3b260" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M70 65 L56 50 Q50 44 55 38" stroke="#f3b260" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+                        </g>
+
+                        <!-- السيف العربي الثاني -->
+                        <g>
+                            <path d="M168 64 Q116 114 67 190 Q124 119 172 68 Z" fill="#f3b260"/>
+                            <path d="M178 76 L160 56" stroke="#f3b260" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M170 65 L184 50 Q190 44 185 38" stroke="#f3b260" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+                        </g>
+
+                        <!-- النصوص الجانبية -->
+                        <text x="176" y="128" fill="#f3b260" font-family="Tajawal, sans-serif" font-size="30" font-weight="800" text-anchor="middle">بني</text>
+                        <text x="64" y="128" fill="#f3b260" font-family="Tajawal, sans-serif" font-size="28" font-weight="800" text-anchor="middle">مروان</text>
+
+                        <!-- الرقم 708 في الأعلى والأسفل -->
+                        <g id="emblem-numbers">
+                            <text x="120" y="75" fill="#f3b260" font-family="Tajawal, sans-serif" font-size="28" font-weight="800" text-anchor="middle">708</text>
+                            <text x="120" y="186" fill="#f3b260" font-family="Tajawal, sans-serif" font-size="28" font-weight="800" text-anchor="middle">708</text>
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- زر إظهار وإخفاء الرقم 708 -->
+                <div class="mb-6">
+                    <button id="toggle-708-btn" type="button" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-heritage-gold bg-heritage-dark/80 hover:bg-heritage-dark border border-heritage-gold/50 px-4 py-2 rounded-full transition-all active:scale-95">
+                        <span id="toggle-708-text">إخفاء الرقم 708</span>
+                    </button>
+                </div>
+
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-snug mb-3">
+                    بني مروان في منطقة تبوك
+                </h1>
+
+                <p class="max-w-2xl mx-auto text-stone-100 text-base sm:text-lg leading-relaxed mb-8">
+                    توثيق أهلي للامتداد الزمني والحضور الاجتماعي في المنطقة
+                </p>
+
+                <!-- أزرار الإجراءات -->
+                <div class="flex flex-wrap items-center justify-center gap-3">
+                    <a href="https://bani-marwan-tabuk.blogspot.com/" target="_blank" rel="noopener noreferrer" class="bg-heritage-gold hover:bg-amber-300 text-heritage-dark font-bold px-6 py-3 rounded-xl shadow-lg transition-all active:scale-95 inline-flex items-center gap-2 text-sm sm:text-base">
+                        <span>زيارة المدونة الرسمية</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                        </svg>
+                    </a>
+                    <a href="#timeline" class="bg-white/10 hover:bg-white/20 text-white border border-heritage-gold/50 font-bold px-5 py-3 rounded-xl transition-all active:scale-95 text-sm sm:text-base">
+                        الامتداد الزمني
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. قسم الامتداد الزمني -->
+        <section id="timeline" class="max-w-4xl mx-auto px-4 pt-10 sm:pt-14">
+            <div class="bg-white rounded-3xl shadow-sm border border-heritage-gold/30 p-6 sm:p-10 text-center">
+                <div class="w-16 h-1 bg-heritage-gold mx-auto rounded-full mb-5"></div>
+                <span class="inline-block text-heritage-burgundy bg-heritage-creamDark px-3.5 py-1 rounded-full text-xs font-bold mb-3">
+                    توثيق أهلي ومحلي
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-heritage-burgundy mb-6">
+                    الامتداد الزمني في منطقة تبوك
+                </h2>
+
+                <div class="grid grid-cols-2 gap-3 sm:gap-5 max-w-md mx-auto mb-6">
+                    <div class="bg-heritage-cream rounded-2xl p-4 border border-heritage-gold/30">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-heritage-burgundy">1895م</div>
+                        <div class="text-xs sm:text-sm text-heritage-ink/80 mt-1 font-medium">بداية الاستقرار تقريباً</div>
+                    </div>
+                    <div class="bg-heritage-cream rounded-2xl p-4 border border-heritage-gold/30">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-heritage-burgundy">~130</div>
+                        <div class="text-xs sm:text-sm text-heritage-ink/80 mt-1 font-medium">عاماً من التواجد</div>
+                    </div>
+                </div>
+
+                <p class="text-heritage-ink/90 text-base sm:text-lg leading-loose max-w-2xl mx-auto font-medium">
+                    تشير الروايات الشفهية وتوارث الذاكرة العائلية إلى أن حضور واستقرار أسر وفروع من قبيلة بني مروان في منطقة تبوك يعود إلى قرابة عام <strong class="text-heritage-burgundy">1895م</strong> تقريباً، أي ما يقارب <strong class="text-heritage-burgundy">130 عاماً</strong> من التواجد والاندماج الاجتماعي في المنطقة عبر الأجيال المتعاقبة.
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. قسم أبرز الفروع المذكورة -->
+        <section id="branches" class="max-w-4xl mx-auto px-4 pt-10 sm:pt-14">
+            <div class="text-center mb-8">
+                <div class="w-16 h-1 bg-heritage-gold mx-auto rounded-full mb-4"></div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-heritage-burgundy">
+                    أبرز الفروع المذكورة
+                </h2>
+                <p class="text-heritage-ink/70 text-sm sm:text-base mt-2">
+                    من الفروع والأسر المروانية الحاضرة ضمن النسيج الاجتماعي لمنطقة تبوك
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <article class="bg-white rounded-2xl p-6 border border-heritage-gold/35 shadow-sm text-center hover:border-heritage-gold transition-colors">
+                    <div class="inline-flex items-center justify-center px-5 py-2 mb-3 rounded-full bg-heritage-burgundy text-heritage-gold font-extrabold text-base shadow-sm border border-heritage-gold/40">
+                        المتنبك
+                    </div>
+                    <h3 class="text-xl font-extrabold text-heritage-burgundy mb-2">المتنبك</h3>
+                    <p class="text-heritage-ink/80 text-sm leading-relaxed">
+                        من الأسر والفروع المروانية المستقرة في منطقة تبوك، ولها حضورها الاجتماعي وترابطها الأسري عبر الأجيال.
+                    </p>
+                </article>
+
+                <article class="bg-white rounded-2xl p-6 border border-heritage-gold/35 shadow-sm text-center hover:border-heritage-gold transition-colors">
+                    <div class="inline-flex items-center justify-center px-5 py-2 mb-3 rounded-full bg-heritage-burgundy text-heritage-gold font-extrabold text-base shadow-sm border border-heritage-gold/40">
+                        الأزيبي
+                    </div>
+                    <h3 class="text-xl font-extrabold text-heritage-burgundy mb-2">الأزيبي</h3>
+                    <p class="text-heritage-ink/80 text-sm leading-relaxed">
+                        من الفروع والأسر المرتبطة بقبيلة بني مروان والحاضرة ضمن نسيجها الاجتماعي في منطقة تبوك.
+                    </p>
+                </article>
+
+                <article class="bg-white rounded-2xl p-6 border border-heritage-gold/35 shadow-sm text-center hover:border-heritage-gold transition-colors">
+                    <div class="inline-flex items-center justify-center px-5 py-2 mb-3 rounded-full bg-heritage-burgundy text-heritage-gold font-extrabold text-base shadow-sm border border-heritage-gold/40">
+                        القيسي
+                    </div>
+                    <h3 class="text-xl font-extrabold text-heritage-burgundy mb-2">القيسي</h3>
+                    <p class="text-heritage-ink/80 text-sm leading-relaxed">
+                        من الفروع المذكورة ضمن امتداد أسر بني مروان وتواجدهم المتعاقب في منطقة تبوك.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 5. قسم الملاحظة والمصادر -->
+        <section id="about" class="max-w-4xl mx-auto px-4 pt-10 sm:pt-14">
+            <div class="bg-heritage-creamDark rounded-3xl border border-heritage-gold/40 p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-5 text-center sm:text-right">
+                <div class="w-14 h-14 rounded-2xl bg-heritage-burgundy text-heritage-gold flex items-center justify-center shrink-0 shadow">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h2 class="text-xl font-extrabold text-heritage-burgundy mb-2">تنويه حول الشعار والمصادر</h2>
+                    <p class="text-heritage-ink/90 text-sm sm:text-base leading-relaxed">
+                        الشعار المعروض في هذا التطبيق (الدائرة الذهبية والسيفان المتقاطعان على خلفية عنابية) هو <strong>هوية بصرية وتعريفية حديثة</strong> خاصة بالمدونة والتطبيق وليس علماً تاريخياً قديماً للقبيلة. كما أن التقديرات الزمنية المذكورة هنا تستند إلى الروايات الشفهية وتوارث الذاكرة الأسرية في سياق التوثيق الأهلي والمحلي.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. التذييل -->
+    <footer class="max-w-4xl w-full mx-auto px-4 mt-12 pb-6 text-center text-xs sm:text-sm text-heritage-ink/70">
+        <div class="border-t border-heritage-gold/30 pt-6">
+            <p class="font-bold text-heritage-burgundy">بني مروان في منطقة تبوك</p>
+            <p class="mt-1">جميع الحقوق محفوظة © توثيق أهلي ومحلي</p>
+            <p class="mt-2">
+                <a href="https://bani-marwan-tabuk.blogspot.com/" target="_blank" rel="noopener noreferrer" class="text-heritage-burgundy hover:underline font-bold">
+                    bani-marwan-tabuk.blogspot.com
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- شريط تنقل سفلي للجوال -->
+    <nav aria-label="التنقل السريع" class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-heritage-gold/35 shadow-lg">
+        <div class="grid grid-cols-4 h-16 max-w-md mx-auto">
+            <a href="#home" class="flex flex-col items-center justify-center gap-1 text-heritage-burgundy font-bold">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                <span class="text-[11px]">الرئيسية</span>
+            </a>
+            <a href="#timeline" class="flex flex-col items-center justify-center gap-1 text-heritage-ink/75 hover:text-heritage-burgundy font-bold">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span class="text-[11px]">التاريخ</span>
+            </a>
+            <a href="#branches" class="flex flex-col items-center justify-center gap-1 text-heritage-ink/75 hover:text-heritage-burgundy font-bold">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span class="text-[11px]">الفروع</span>
+            </a>
+            <a href="https://bani-marwan-tabuk.blogspot.com/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center gap-1 text-heritage-ink/75 hover:text-heritage-burgundy font-bold">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                <span class="text-[11px]">المدونة</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- 7. نافذة تعليمات تثبيت التطبيق على الجوال -->
+    <div id="install-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
+        <div class="modal-card bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-heritage-gold/40">
+            <div class="flex items-center justify-between mb-4">
+                <h3 id="install-modal-title" class="text-xl font-extrabold text-heritage-burgundy">إضافة للشاشة الرئيسية</h3>
+                <button id="close-install-btn" type="button" class="w-9 h-9 rounded-full bg-heritage-cream text-heritage-ink hover:bg-heritage-creamDark flex items-center justify-center font-bold text-lg" aria-label="إغلاق">×</button>
+            </div>
+
+            <p class="text-sm text-heritage-ink/80 mb-4 leading-relaxed">
+                أضف هذا التطبيق إلى شاشة جوالك الرئيسية ليفتح مباشرة كأيقونة تطبيق سريعة:
+            </p>
+
+            <div class="space-y-3">
+                <div class="bg-heritage-cream rounded-2xl p-4 border border-heritage-gold/30">
+                    <div class="font-bold text-heritage-burgundy mb-1.5">لمستخدمي آيفون (Safari)</div>
+                    <ol class="text-sm text-heritage-ink/85 space-y-1 list-decimal list-inside">
+                        <li>اضغط على زر <strong>المشاركة</strong> أسفل الشاشة.</li>
+                        <li>اختر <strong>إضافة إلى الصفحة الرئيسية</strong>.</li>
+                        <li>اضغط على <strong>إضافة</strong> في الأعلى.</li>
+                    </ol>
+                </div>
+
+                <div class="bg-heritage-cream rounded-2xl p-4 border border-heritage-gold/30">
+                    <div class="font-bold text-heritage-burgundy mb-1.5">لمستخدمي أندرويد (Chrome)</div>
+                    <ol class="text-sm text-heritage-ink/85 space-y-1 list-decimal list-inside">
+                        <li>اضغط على قائمة <strong>النقاط الثلاث (⋮)</strong> أعلى المتصفح.</li>
+                        <li>اختر <strong>تثبيت التطبيق</strong> أو <strong>الإضافة إلى الشاشة الرئيسية</strong>.</li>
+                        <li>أكد التثبيت لتظهر الأيقونة على جوالك.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <button id="confirm-install-close" type="button" class="w-full mt-5 bg-heritage-burgundy hover:bg-heritage-dark text-white font-bold py-3 rounded-xl transition-colors">
+                حسناً، فهمت
+            </button>
+        </div>
+    </div>
+
+    <!-- كود JavaScript بسيط وآمن بالكامل -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            try {
+                // 1. زر إظهار / إخفاء الرقم 708 في الشعار الرئيسي
+                var show708 = true;
+                var toggleBtn = document.getElementById('toggle-708-btn');
+                var toggleText = document.getElementById('toggle-708-text');
+                var numbersGroup = document.getElementById('emblem-numbers');
+                var lineSplit = document.getElementById('emblem-line-split');
+                var lineFull = document.getElementById('emblem-line-full');
+
+                if (toggleBtn && numbersGroup && lineSplit && lineFull) {
+                    toggleBtn.addEventListener('click', function () {
+                        show708 = !show708;
+                        if (show708) {
+                            numbersGroup.style.display = 'inline';
+                            lineSplit.style.display = 'inline';
+                            lineFull.style.display = 'none';
+                            if (toggleText) toggleText.textContent = 'إخفاء الرقم 708';
+                        } else {
+                            numbersGroup.style.display = 'none';
+                            lineSplit.style.display = 'none';
+                            lineFull.style.display = 'inline';
+                            if (toggleText) toggleText.textContent = 'إظهار الرقم 708';
+                        }
+                    });
+                }
+
+                // 2. نافذة تعليمات التثبيت على الشاشة الرئيسية
+                var installBtn = document.getElementById('install-btn');
+                var installModal = document.getElementById('install-modal');
+                var closeInstallBtn = document.getElementById('close-install-btn');
+                var confirmInstallClose = document.getElementById('confirm-install-close');
+                var deferredPrompt = null;
+
+                window.addEventListener('beforeinstallprompt', function (e) {
+                    e.preventDefault();
+                    deferredPrompt = e;
+                });
+
+                function openModal() {
+                    if (installModal) installModal.classList.remove('hidden');
+                }
+
+                function closeModal() {
+                    if (installModal) installModal.classList.add('hidden');
+                }
+
+                if (installBtn) {
+                    installBtn.addEventListener('click', function () {
+                        if (deferredPrompt) {
+                            deferredPrompt.prompt();
+                            deferredPrompt.userChoice.then(function () {
+                                deferredPrompt = null;
+                            }).catch(function () {
+                                openModal();
+                            });
+                        } else {
+                            openModal();
+                        }
+                    });
+                }
+
+                if (closeInstallBtn) closeInstallBtn.addEventListener('click', closeModal);
+                if (confirmInstallClose) confirmInstallClose.addEventListener('click', closeModal);
+                if (installModal) {
+                    installModal.addEventListener('click', function (e) {
+                        if (e.target === installModal) closeModal();
+                    });
+                }
+
+                // 3. إعداد أيقونة آيفون و Web App Manifest بأمان
+                var heroSvg = document.getElementById('hero-emblem');
+                if (heroSvg) {
+                    var svgMarkup = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">' +
+                        '<rect width="240" height="240" rx="48" fill="#6e0e0e"/>' +
+                        heroSvg.innerHTML.replace('id="emblem-line-full"', '').replace('style="display: none;"', 'style="display:none"') +
+                        '</svg>';
+                    var iconUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgMarkup);
+
+                    var favEl = document.getElementById('app-favicon');
+                    var appleEl = document.getElementById('apple-icon');
+                    if (favEl) favEl.setAttribute('href', iconUrl);
+                    if (appleEl) appleEl.setAttribute('href', iconUrl);
+
+                    var manifest = {
+                        name: 'بني مروان في منطقة تبوك',
+                        short_name: 'بني مروان',
+                        description: 'توثيق أهلي للامتداد الزمني والحضور الاجتماعي في المنطقة',
+                        start_url: '.',
+                        display: 'standalone',
+                        dir: 'rtl',
+                        lang: 'ar',
+                        background_color: '#fcf8f2',
+                        theme_color: '#6e0e0e',
+                        icons: [
+                            { src: iconUrl, sizes: '192x192', type: 'image/svg+xml', purpose: 'any maskable' },
+                            { src: iconUrl, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
+                        ]
+                    };
+                    var manifestEl = document.getElementById('pwa-manifest');
+                    if (manifestEl) {
+                        manifestEl.setAttribute('href', 'data:application/manifest+json;charset=utf-8,' + encodeURIComponent(JSON.stringify(manifest)));
+                    }
+                }
+            } catch (err) {
+                console.error('App initialization notice:', err);
+            }
+        });
+    </script>
+</body>
+</html>
